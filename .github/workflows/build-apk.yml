@@ -26,7 +26,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract launcher
-        run: unzip VongolaEclipse-Android-Source.zip
+        run: unzip EclipseOS-Android-Source-v0.2.zip
 
       - name: Build APK
         run: gradle -p VongolaEclipse :app:assembleDebug
